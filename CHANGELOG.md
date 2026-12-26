@@ -1,6 +1,10 @@
 ### next
 
-* Upgraded the `webmock` gem to 6.0 and allowed newer major versions (#83)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.10.0 (26 December 2026)
+
+* Upgraded the `webmock` gem to 6.0 and allowed newer major versions ([#83](https://github.com/hausgold/rimless/pull/83))
 
 ### 3.9.0 (28 September 2026)
 
