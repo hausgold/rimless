@@ -1,6 +1,6 @@
 ### next
 
-* TODO: Replace this bullet point with an actual description of a change.
+* Upgraded the `webmock` gem to 6.0 and allowed newer major versions (#83)
 
 ### 3.9.0 (28 September 2026)
 

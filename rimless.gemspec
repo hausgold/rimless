@@ -44,6 +44,6 @@ Gem::Specification.new do |spec|
   spec.add_dependency 'retries', '>= 0.0.5'
   spec.add_dependency 'sparsify', '~> 1.1'
   spec.add_dependency 'waterdrop', '~> 2.8'
-  spec.add_dependency 'webmock', '~> 3.26'
+  spec.add_dependency 'webmock', '>= 6.0'
   spec.add_dependency 'zeitwerk', '~> 2.7'
 end
