@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#84)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.11.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#84](https://github.com/hausgold/rimless/pull/84))
 
 ### 3.10.0 (26 December 2026)
 
